@@ -8,6 +8,7 @@ Some of my connectors use official public APIs; those that fit the community cat
 
 | Connector | What it does | Maturity |
 |---|---|---|
+| [google-authenticator](./connectors/google-authenticator/SKILL.md) | Google Authenticator through a docked Android device over adb: status checks, one named account's current code for a waiting sign-in, typed straight into the focused PC window so it never passes through chat or a log. No API exists; the signed-in app is the connector. | ✅ Live |
 | [google-health](./connectors/google-health/SKILL.md) | Read and write sleep, weight, and body fat in Google Health (formerly Fitbit) via the Google Health API and the ghealth CLI, with onward export to Health Connect. | ✅ Live |
 | [google-location-sharing](./connectors/google-location-sharing/SKILL.md) | Read Google Maps Location Sharing: the locations people share with your Google account (address, freshness, phone battery), plus your own shared location, via the gls CLI. | ✅ Live |
 | [guardian](./connectors/guardian/CONNECTOR.md) | Full-text Guardian article search, section browsing, and article content via the Guardian Open Platform API. | ✅ Live |
