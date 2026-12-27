@@ -10,10 +10,13 @@
 - Static face: morning/night outfit automations do not redraw StackChan, theme LED leg only.
 - Theme LED Pingwina pink ff69b4 (255,105,180) accents and pending; error red. Theme change updates LEDs same run.
 - Lean firmware: avatar sync/face, realtime voice greeting tap-interrupt, reply notify, wakeword starts call (listening off until Settings Sound), PSRAM buffers/stacks, brightness floor, board avatar_px 240, speaker speech chain 400Hz HPF, custom 6M OTA partitions.
-- All-options build OOM flash/DMA, do not retry. Camera parked upstream.
+- All-options build OOM flash/DMA, do not retry.
+- Dance gesture, breathing pink idle LED, all state LEDs pink. Pet/expressions already SDK touch happy hop hearts blush blink.
+- Camera cannot wire current SDK StackChan/CoreS3 (camera only Watcher/P4/Mosaico, no driver/capture, DMA tight); PC webcam at Pingwina discretion instead.
 
 ## Commands
-- device.health, device.guide, display.show_animation, face.set, sound.play, stackchan.look, stackchan.gesture, stackchan.lights, wakeword.disable.
+- device.health, device.guide, display.show_animation, face.set, sound.play, stackchan.look, stackchan.gesture nod/shake/look_around/dance, stackchan.lights, stackchan.call_start, wakeword.disable.
+- call_start verified Dec 27, 2026: handler muse_input_call() not muse_voice_call_start(), registry noise_control.cpp add_command. Audio didn't start boot: reset, verify chime, retry.
 - Hold talk voice note brief text reply; tap realtime call; wake Hey Muse after enabling.
 
 ## Safety
