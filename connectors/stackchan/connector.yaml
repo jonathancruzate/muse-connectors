@@ -1,0 +1,6 @@
+id: custom.stackchan
+title: StackChan
+description: "Use StackChan when Jonathan asks about his M5Stack StackChan desk robot, Pingwina embodied face, voice notes, realtime call, head gestures, theme LEDs, wake word, firmware build/flash, or recovery. Docs-only connector, paired Muse gadget commands plus PC USB build/flash lane, no credentials stored. Final Dec 27, 2026: wide short head no hat/scarf/body, bottom flush, pink theme LED ff69b4, lean firmware avatar_px 240 speech chain, static face no outfit redraw automation. Skill local-stackchan."
+include_in_prompt: true
+require_auth: false
+aliases: ["StackChan", "stackchan", "M5Stack Stack-Chan", "desk robot"]
