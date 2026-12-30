@@ -1,0 +1,6 @@
+id: "custom.google-workspace"
+title: "Google Workspace"
+description: "DUO LANE (Dec 25, 2026, Jonathan's order): router with no API of its own; sub-apps stay API-primary, and the no-API surface Google Vids runs on the Surface Duo in Duo Chrome, user 0, device:surface-duo lease, display off at closeout. Use Google Workspace when the user asks about his Google Workspace content as a whole, or a Google Workspace app with no dedicated connector (Google Vids): umbrella router over Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, and Contacts, which keep their own connectors and lanes (custom Gmail Personal and custom Google Calendar Personal first for primary-account work, official connectors as fallback). Docs-only connector, no API credential and no helpers; it exists so the Gemini Travel planning, Money tracker, Business, and Productivity suite bundles' Google Workspace app has one installed Muse entry. Google Vids has no API lane here: browser lane (1) VM with egress staged, fallback (2) VPS with egress Default profile. Status Dec 25, 2026: installed as router; sub-app connectors live-verified separately, Vids in Duo Chrome verified signed in, empty."
+include_in_prompt: true
+require_auth: false
+aliases: ["Google Workspace", "Workspace", "Google Vids", "Vids"]
