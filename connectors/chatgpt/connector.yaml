@@ -1,0 +1,6 @@
+id: "custom.chatgpt"
+title: "ChatGPT (Free)"
+description: "Use ChatGPT when the user asks to use ChatGPT, ChatGPT Free, or its free model, or to ask ChatGPT a question: the free consumer web product at chatgpt.com (free default GPT-5.6 Luna, unlimited everyday text, separate limits on images/uploads/voice/deep research), not the paid OpenAI API, which has no free tier. Docs-only connector, no API credential and no helpers: account work runs as a browser task in a signed-in chatgpt.com session, sign-in is Continue with Google for jonathan.r.cruzate@gmail.com, verified live Dec 28, 2026 on the device in-app browser (account Jonathan Cruzate, Personal, plan Free, model GPT-5.6 Luna). Human cadence only, no token/cookie extraction, no scripting the private web API."
+include_in_prompt: true
+require_auth: false
+aliases: ["ChatGPT Free", "chatgpt.com", "GPT-5.6 Luna", "ask ChatGPT"]

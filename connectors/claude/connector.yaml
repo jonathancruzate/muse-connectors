@@ -1,0 +1,6 @@
+id: "custom.claude"
+title: "Claude (Free)"
+description: "Use Claude when the user asks to use Claude, Claude Free, or claude.ai, or to ask Claude a question: Anthropic's free consumer web product at claude.ai (free Sonnet 5.6 default and Haiku 5.5, no Opus/Fable/Claude Code, 5-hour plus weekly usage limits, Projects capped at 5), not the paid Anthropic API, which has no free tier. Docs-only connector, no API credential and no helpers: account work runs as a browser task in a signed-in claude.ai session, verified live Dec 28, 2026 on the device in-app browser (account Jonathan, jonathan.r.cruzate@gmail.com, plan Free, Sonnet 5.6 selected, Haiku 5.5 available, Opus/Fable upgrade-only). Human cadence only, no subscription OAuth token or cookie extraction."
+include_in_prompt: true
+require_auth: false
+aliases: ["Claude Free", "claude.ai", "ask Claude", "Anthropic Claude web"]
